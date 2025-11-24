@@ -1,0 +1,38 @@
+body {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 300;
+  background-image: linear-gradient(to bottom right, #00f490, #00bbc9);
+}
+h1 {
+  font-family: "Abril Fatface", cursive;
+}
+.jumbotron {
+  background-color: rgba(250, 229, 18, 0);
+}
+body {
+  width: 1024px;
+  margin: 0px auto;
+}
+.MYCARDS {
+  display: flex;
+  justify-content: space-around;
+}
+.drop-shadow-my {
+  text-shadow: 2px 3px 3px rgba(0, 0, 0, 0.153);
+}
+.lead {
+  font-size: 2rem;
+  color: white;
+}
+.btn-outline-light {
+  border-color: white;
+  border-width: 1.25px;
+}
+.btn-outline-light:hover {
+  background-color: rgba(255, 255, 255, 0.203);
+}
+.btn-primary,
+.btn-primary:hover {
+  background-color: #00bbc9;
+  border-color: #00bbc9;
+}

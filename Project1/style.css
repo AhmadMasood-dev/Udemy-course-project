@@ -1,0 +1,64 @@
+body {
+  background-color: #2f3035;
+  background-image: url(images/background-adare-restaurant.jpg);
+  background-size: cover;
+}
+header {
+  /* background-color: skyblue; */
+  height: 90px;
+  text-align: center;
+}
+nav {
+  background-color: rgba(0, 0, 0, 0.3);
+  padding-top: 9px;
+  padding-bottom: 9px;
+  text-align: center;
+}
+nav a {
+  color: bisque;
+  text-decoration: none;
+  font-size: 16px;
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
+main {
+  /* background-color: coral; */
+  height: 300px;
+  text-align: center;
+  padding-top: 50px;
+  padding-left: 105px;
+  padding-right: 110px;
+}
+footer {
+  background-color: rgba(0, 0, 0, 0.404);
+  text-align: center;
+  padding-top: 20px;
+  height: 60px;
+}
+footer p {
+  font-size: 10px;
+}
+.container {
+  width: 1024px;
+  margin-left: auto;
+  margin-right: auto;
+}
+h1 {
+  font-size: 55px;
+  color: antiquewhite;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+p {
+  font-size: 18px;
+  color: antiquewhite;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.link {
+  color: bisque;
+  font-family: Arial, Helvetica, sans-serif;
+  /* text-decoration: none; */
+}
+section {
+  text-align: center;
+}
